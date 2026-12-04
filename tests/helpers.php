@@ -1,4 +1,6 @@
 <?php
+const APP_TESTING = true;
+
 if (!function_exists('testFunction')) {
     function testFunction() {
         squiz("This is a test function from helpers.php");
