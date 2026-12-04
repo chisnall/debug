@@ -1,1 +1,371 @@
-PD9waHANCg0KdXNlIFN5bWZvbnlcQ29tcG9uZW50XFZhckR1bXBlclxDbG9uZXJcVmFyQ2xvbmVyOw0KdXNlIFN5bWZvbnlcQ29tcG9uZW50XFZhckR1bXBlclxEdW1wZXJcSHRtbER1bXBlcjsNCg0KaWYgKCEgZnVuY3Rpb25fZXhpc3RzKCdzcXVpeicpKSB7DQogICAgLyoqDQogICAgICogQHBhcmFtIG1peGVkIC4uLiRlbnRyaWVzDQogICAgICogQHJldHVybiBib29sDQogICAgICovDQogICAgZnVuY3Rpb24gc3F1aXooLi4uJGVudHJpZXMpOiBib29sDQogICAgew0KICAgICAgICAvLyBJbml0DQogICAgICAgICRjb21tZW50ID0gbnVsbDsNCiAgICAgICAgJHhkZWJ1ZyA9IG51bGw7DQogICAgICAgICR0ZXJtaW5hdGVkID0gZmFsc2U7DQogICAgICAgICRodG1sRHVtcCA9IG51bGw7DQoNCiAgICAgICAgLy8gUHJvY2VzcyBlbnRyaWVzDQogICAgICAgIGZvcmVhY2ggKCRlbnRyaWVzIGFzICRpbmRleCA9PiAkZW50cnkpIHsNCiAgICAgICAgICAgIC8vIExvb2sgZm9yIGNvbW1lbnQNCiAgICAgICAgICAgIGlmIChpc19zdHJpbmcoJGVudHJ5KSAmJiBzdHJuY2FzZWNtcCgkZW50cnksICdjb21tZW50OicsIDgpID09PSAwKSB7DQogICAgICAgICAgICAgICAgJGNvbW1lbnQgPSBwcmVnX3JlcGxhY2UoJy9eY29tbWVudDovaScsICcnLCAkZW50cnkpOw0KICAgICAgICAgICAgICAgIHVuc2V0KCRlbnRyaWVzWyRpbmRleF0pOw0KICAgICAgICAgICAgICAgIGNvbnRpbnVlOw0KICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICAvLyBMb29rIGZvciBYZGVidWcgdHJhY2UgZmlsZQ0KICAgICAgICAgICAgaWYgKGlzX3N0cmluZygkZW50cnkpICYmIHN0cm5jYXNlY21wKCRlbnRyeSwgJ3hkZWJ1ZzonLCA3KSA9PT0gMCkgew0KICAgICAgICAgICAgICAgICR4ZGVidWcgPSBwcmVnX3JlcGxhY2UoJy9eeGRlYnVnOi9pJywgJycsICRlbnRyeSk7DQogICAgICAgICAgICAgICAgdW5zZXQoJGVudHJpZXNbJGluZGV4XSk7DQogICAgICAgICAgICAgICAgY29udGludWU7DQogICAgICAgICAgICB9DQoNCiAgICAgICAgICAgIC8vIExvb2sgZm9yIGNhbGxlZCBmcm9tIHNxdWl6ZCgpDQogICAgICAgICAgICBpZiAoJGVudHJ5ID09PSAnX19URVJNSU5BVEVEX18nKSB7DQogICAgICAgICAgICAgICAgJHRlcm1pbmF0ZWQgPSB0cnVlOw0KICAgICAgICAgICAgICAgIHVuc2V0KCRlbnRyaWVzWyRpbmRleF0pOw0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQoNCiAgICAgICAgLy8gR2V0IGJhY2t0cmFjZQ0KICAgICAgICAkYmFja3RyYWNlID0gZGVidWdfYmFja3RyYWNlKERFQlVHX0JBQ0tUUkFDRV9JR05PUkVfQVJHUywgMik7DQoNCiAgICAgICAgLy8gQ2hlY2sgaWYgdGhpcyB3YXMgY2FsbGVkIGZyb20gc3F1aXpkKCkgZnVuY3Rpb24NCiAgICAgICAgaWYgKCR0ZXJtaW5hdGVkKSB7DQogICAgICAgICAgICAvLyBEZXRlcm1pbmUgZmlsZSBhbmQgbGluZSBjYWxsaW5nIHRoaXMNCiAgICAgICAgICAgICRmaWxlID0gJGJhY2t0cmFjZVsxXVsnZmlsZSddID8/ICd1bmtub3duJzsNCiAgICAgICAgICAgICRsaW5lID0gJGJhY2t0cmFjZVsxXVsnbGluZSddID8/ICd1bmtub3duJzsNCiAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgIC8vIERldGVybWluZSBmaWxlIGFuZCBsaW5lIGNhbGxpbmcgdGhpcw0KICAgICAgICAgICAgJGZpbGUgPSAkYmFja3RyYWNlWzBdWydmaWxlJ10gPz8gJ3Vua25vd24nOw0KICAgICAgICAgICAgJGxpbmUgPSAkYmFja3RyYWNlWzBdWydsaW5lJ10gPz8gJ3Vua25vd24nOw0KICAgICAgICB9DQoNCiAgICAgICAgLy8gR2V0IGNsYXNzIGFuZCBmdW5jdGlvbiBjYWxsaW5nIHRoaXMNCiAgICAgICAgJGNsYXNzID0gJGJhY2t0cmFjZUVudHJ5ID0gJGJhY2t0cmFjZVsxXVsnY2xhc3MnXSA/PyBudWxsOw0KICAgICAgICAkZnVuY3Rpb24gPSAkYmFja3RyYWNlRW50cnkgPSAkYmFja3RyYWNlWzFdWydmdW5jdGlvbiddID8/IG51bGw7DQoNCiAgICAgICAgLy8gR2V0IHRyYWNlIHN0cmluZyBieSB0aHJvd2luZyBhbiBleGNlcHRpb24NCiAgICAgICAgJHRyYWNlU3RyaW5nID0gKG5ldyBcRXhjZXB0aW9uKCkpLT5nZXRUcmFjZUFzU3RyaW5nKCk7DQoNCiAgICAgICAgLy8gRGV0ZXJtaW5lIHVzZXIgYW5kIHByb2plY3QNCiAgICAgICAgJGZpbGVBcnJheSA9IGV4cGxvZGUoJy8nLCB0cmltKCRmaWxlLCAnLycpKTsNCiAgICAgICAgJHVzZXIgPSAkZmlsZUFycmF5WzNdOw0KICAgICAgICAkcHJvamVjdCA9ICRmaWxlQXJyYXlbNF07DQoNCiAgICAgICAgLy8gRm9yIGhvbWUgRG9ja2VyIGNvbnRhaW5lcg0KICAgICAgICBpZiAoZ2V0aG9zdG5hbWUoKSA9PT0gJ2RlYnVnJykgew0KICAgICAgICAgICAgJHVzZXIgPSAnYXBwJzsNCiAgICAgICAgfQ0KDQogICAgICAgIC8vIERldGVybWluZSBsb2cgZGlyZWN0b3J5DQogICAgICAgICRsb2dEaXJlY3RvcnkgPSAiL3JsZy93ZWIvbG9nLyR1c2VyL2RlYnVnL2VudHJpZXMiOw0KDQogICAgICAgIC8vIENyZWF0ZSBsb2cgZGlyZWN0b3J5DQogICAgICAgIGlmICggISBpc19kaXIoJGxvZ0RpcmVjdG9yeSkpIHsNCiAgICAgICAgICAgIG1rZGlyKCRsb2dEaXJlY3RvcnkpOw0KICAgICAgICAgICAgY2htb2QoJGxvZ0RpcmVjdG9yeSwgMDc3MCk7DQogICAgICAgIH0NCg0KICAgICAgICAvLyBEZXRlcm1pbmUgbG9nIGZpbGUNCiAgICAgICAgJGlkID0gKGludCkgKG1pY3JvdGltZSh0cnVlKSAqIDFfMDAwXzAwMCk7DQogICAgICAgICRsb2dGaWxlID0gIiRsb2dEaXJlY3RvcnkvJGlkLmxvZyI7DQoNCiAgICAgICAgLy8gUHJvY2VzcyBlbnRyaWVzDQogICAgICAgIGZvcmVhY2ggKCRlbnRyaWVzIGFzICRpbmRleCA9PiAkZW50cnkpIHsNCiAgICAgICAgICAgIC8vIEFkZCBzcGFjZXIgZm9yIDJuZCBhbmQgc3Vic2VxdWVudCBlbnRyaWVzDQogICAgICAgICAgICBpZiAoJGluZGV4ID4gMCkgew0KICAgICAgICAgICAgICAgICRodG1sRHVtcCAuPSAnPGRpdiBjbGFzcz0ic3BhY2VyIj48L2Rpdj4nOw0KICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICAvLyBDb252ZXJ0IGVudHJ5IHRvIFN5bWZvbnkgVmFyRHVtcGVyIEhUTUwNCiAgICAgICAgICAgICRjbG9uZXIgPSBuZXcgVmFyQ2xvbmVyOw0KICAgICAgICAgICAgJGR1bXBlciA9IG5ldyBIdG1sRHVtcGVyOw0KICAgICAgICAgICAgJGNsb25lZCA9ICRjbG9uZXItPmNsb25lVmFyKCRlbnRyeSk7DQogICAgICAgICAgICBvYl9zdGFydCgpOw0KICAgICAgICAgICAgJGR1bXBlci0+ZHVtcCgkY2xvbmVkKTsNCiAgICAgICAgICAgICRodG1sRHVtcCAuPSBvYl9nZXRfY2xlYW4oKTsNCiAgICAgICAgfQ0KDQogICAgICAgIC8vIEdldCByZXF1ZXN0IGRhdGENCiAgICAgICAgJHJlcXVlc3RQYXRoID0gJF9TRVJWRVJbJ1JFUVVFU1RfVVJJJ10gPz8gJyc7DQogICAgICAgICRyZXF1ZXN0TWV0aG9kID0gJF9TRVJWRVJbJ1JFUVVFU1RfTUVUSE9EJ10gPz8gJyc7DQogICAgICAgICRyZXF1ZXN0Q29udGVudFR5cGUgPSAkX1NFUlZFUlsnQ09OVEVOVF9UWVBFJ10gPz8gJyc7DQogICAgICAgICRyZXF1ZXN0R2V0ID0gJF9HRVQgPz8gW107DQogICAgICAgICRyZXF1ZXN0UG9zdCA9ICRfUE9TVCA/PyBbXTsNCg0KICAgICAgICAvLyBEZXRlY3QgQWpheCBQT1NUIHJlcXVlc3QNCiAgICAgICAgaWYgKCRyZXF1ZXN0TWV0aG9kID09PSAnUE9TVCcgJiYgc3RyaXBvcygkcmVxdWVzdENvbnRlbnRUeXBlLCAnYXBwbGljYXRpb24vanNvbicpID09PSAwKSB7DQogICAgICAgICAgICAkcmVxdWVzdFBvc3QgPSBqc29uX2RlY29kZShmaWxlX2dldF9jb250ZW50cygncGhwOi8vaW5wdXQnKSwgdHJ1ZSk7DQogICAgICAgIH0NCg0KICAgICAgICAvLyBEZXRlY3QgcnVubmluZyBpbiBQSFBVbml0DQogICAgICAgICRwaHBVbml0ID0gZGVmaW5lZCgnQVBQX1RFU1RJTkcnKTsNCg0KICAgICAgICAvLyBTZXQgb3V0cHV0DQogICAgICAgICRvdXRwdXQgPSBbDQogICAgICAgICAgICAnaWQnID0+ICRpZCwNCiAgICAgICAgICAgICdwYXRoJyA9PiAkbG9nRmlsZSwNCiAgICAgICAgICAgICdkYXRldGltZScgPT4gZGF0ZSgnWS1tLWQgSDppOnMnKSwNCiAgICAgICAgICAgICdmaWxlJyA9PiAkZmlsZSwNCiAgICAgICAgICAgICdsaW5lJyA9PiAkbGluZSwNCiAgICAgICAgICAgICdjbGFzcycgPT4gJGNsYXNzLA0KICAgICAgICAgICAgJ2Z1bmN0aW9uJyA9PiAkZnVuY3Rpb24sDQogICAgICAgICAgICAnY29tbWVudCcgPT4gJGNvbW1lbnQsDQogICAgICAgICAgICAneGRlYnVnJyA9PiAkeGRlYnVnLA0KICAgICAgICAgICAgJ3Rlcm1pbmF0ZWQnID0+ICR0ZXJtaW5hdGVkLA0KICAgICAgICAgICAgJ3RyYWNlJyA9PiAkdHJhY2VTdHJpbmcsDQogICAgICAgICAgICAnZHVtcCcgPT4gYmFzZTY0X2VuY29kZSgkaHRtbER1bXApLA0KICAgICAgICAgICAgJ3JlcXVlc3QnID0+IFsNCiAgICAgICAgICAgICAgICAncGF0aCcgPT4gJHJlcXVlc3RQYXRoLA0KICAgICAgICAgICAgICAgICdtZXRob2QnID0+ICRyZXF1ZXN0TWV0aG9kLA0KICAgICAgICAgICAgICAgICdnZXQnID0+ICRyZXF1ZXN0R2V0LA0KICAgICAgICAgICAgICAgICdwb3N0JyA9PiAkcmVxdWVzdFBvc3QsDQogICAgICAgICAgICBdLA0KICAgICAgICAgICAgJ3BocFVuaXQnID0+ICRwaHBVbml0LA0KICAgICAgICBdOw0KDQogICAgICAgIC8vIE91dHB1dCBmaWxlDQogICAgICAgIGZpbGVfcHV0X2NvbnRlbnRzKCRsb2dGaWxlLCBzZXJpYWxpemUoJG91dHB1dCkpOw0KDQogICAgICAgIHJldHVybiB0cnVlOw0KICAgIH0NCn0NCg0KaWYgKCEgZnVuY3Rpb25fZXhpc3RzKCdzcXVpemQnKSkgew0KICAgIC8qKg0KICAgICAqIEBwYXJhbSBtaXhlZCAuLi4kZW50cmllcw0KICAgICAqIEByZXR1cm4gYm9vbA0KICAgICAqLw0KICAgIGZ1bmN0aW9uIHNxdWl6ZCguLi4kZW50cmllcyk6IGJvb2wNCiAgICB7DQogICAgICAgIC8vIEFkZCBlbnRyeQ0KICAgICAgICBzcXVpeignX19URVJNSU5BVEVEX18nLCAuLi4kZW50cmllcyk7DQoNCiAgICAgICAgLy8gVGVybWluYXRlDQogICAgICAgIGV4aXQ7DQogICAgfQ0KfQ0KDQppZiAoISBmdW5jdGlvbl9leGlzdHMoJ3RyYWNlJykpIHsNCiAgICAvKioNCiAgICAgKiBAcmV0dXJuIHZvaWQNCiAgICAgKi8NCiAgICBmdW5jdGlvbiB0cmFjZShpbnQgJGxldmVsID0gMjApOiB2b2lkDQogICAgew0KICAgICAgICAvLyBDaGVjayBpZiB0cmFjZSBpcyBlbmFibGVkIGluIHRoZSBjb29raWUNCiAgICAgICAgJHRyYWNlRW5hYmxlZCA9IGlzc2V0KCRfQ09PS0lFWydYREVCVUdfVFJBQ0UnXSkgJiYgJF9DT09LSUVbJ1hERUJVR19UUkFDRSddID09PSAnMSc7DQoNCiAgICAgICAgaWYgKCEgJHRyYWNlRW5hYmxlZCkgew0KICAgICAgICAgICAgcmV0dXJuOw0KICAgICAgICB9DQoNCiAgICAgICAgLy8gQ2hlY2sgbGV2ZWwNCiAgICAgICAgaWYgKCRsZXZlbCA8IDEpIHsNCiAgICAgICAgICAgICRsZXZlbCA9IDE7DQogICAgICAgIH0NCg0KICAgICAgICAvLyBHZXQgZmlsZSBjYWxsaW5nIHRoaXMNCiAgICAgICAgJGJhY2t0cmFjZSA9IGRlYnVnX2JhY2t0cmFjZShERUJVR19CQUNLVFJBQ0VfSUdOT1JFX0FSR1MsIDIpOw0KICAgICAgICAkZmlsZSA9ICRiYWNrdHJhY2VbMF1bJ2ZpbGUnXSA/PyAndW5rbm93bic7DQoNCiAgICAgICAgLy8gRGV0ZXJtaW5lIHVzZXINCiAgICAgICAgJGZpbGVBcnJheSA9IGV4cGxvZGUoJy8nLCB0cmltKCRmaWxlLCAnLycpKTsNCiAgICAgICAgJHVzZXIgPSAkZmlsZUFycmF5WzNdOw0KDQogICAgICAgIC8vIEZvciBob21lIERvY2tlciBjb250YWluZXINCiAgICAgICAgaWYgKGdldGhvc3RuYW1lKCkgPT09ICdkZWJ1ZycpIHsNCiAgICAgICAgICAgICR1c2VyID0gJ2FwcCc7DQogICAgICAgIH0NCg0KICAgICAgICAvLyBEZXRlcm1pbmUgdHJhY2UgZGlyZWN0b3J5DQogICAgICAgICR0cmFjZURpcmVjdG9yeSA9ICIvcmxnL3dlYi9sb2cvJHVzZXIvZGVidWcveGRlYnVnIjsNCg0KICAgICAgICAvLyBDcmVhdGUgdHJhY2UgZGlyZWN0b3J5DQogICAgICAgIGlmICggISBpc19kaXIoJHRyYWNlRGlyZWN0b3J5KSkgew0KICAgICAgICAgICAgbWtkaXIoJHRyYWNlRGlyZWN0b3J5KTsNCiAgICAgICAgICAgIGNobW9kKCR0cmFjZURpcmVjdG9yeSwgMDc3MCk7DQogICAgICAgIH0NCg0KICAgICAgICAvLyBEZXRlcm1pbmUgdHJhY2UgZmlsZSBuYW1lIGFuZCBwYXRoDQogICAgICAgICRpZCA9IChpbnQpIChtaWNyb3RpbWUodHJ1ZSkgKiAxXzAwMF8wMDApOw0KICAgICAgICAkdHJhY2VGaWxlID0gInRyYWNlLiRpZCI7DQogICAgICAgICR0cmFjZVBhdGggPSAiJHRyYWNlRGlyZWN0b3J5LyR0cmFjZUZpbGUueHQiOw0KDQogICAgICAgIC8vIERldGVybWluZSBYZGVidWcgdmVyc2lvbg0KICAgICAgICAvLyBUaGUgaW5pIHNldHRpbmcgYXJlIGRpZmZlcmVudCBiZXR3ZWVuIHZlcnNpb24gMiBhbmQgMw0KICAgICAgICAkeGRlYnVnVmVyc2lvbiA9IHBocHZlcnNpb24oJ3hkZWJ1ZycpOw0KDQogICAgICAgIC8vIFNldCB4ZGVidWcgaW5pIHNldHRpbmdzDQogICAgICAgIGlmICh2ZXJzaW9uX2NvbXBhcmUoJHhkZWJ1Z1ZlcnNpb24sICczLjAuMCcsICc+PScpKSB7DQogICAgICAgICAgICAvLyBWZXJzaW9uIDMNCiAgICAgICAgICAgIGluaV9zZXQoJ3hkZWJ1Zy5vdXRwdXRfZGlyJywgJHRyYWNlRGlyZWN0b3J5KTsNCiAgICAgICAgICAgIGluaV9zZXQoJ3hkZWJ1Zy50cmFjZV9vdXRwdXRfbmFtZScsICR0cmFjZUZpbGUpOw0KICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgLy8gVmVyc2lvbiAyDQogICAgICAgICAgICBpbmlfc2V0KCd4ZGVidWcuY29sbGVjdF9wYXJhbXMnLCAnMCcpOw0KICAgICAgICAgICAgaW5pX3NldCgneGRlYnVnLmNvbGxlY3RfcmV0dXJuJywgJzAnKTsNCiAgICAgICAgICAgIGluaV9zZXQoJ3hkZWJ1Zy5jb2xsZWN0X2Fzc2lnbm1lbnRzJywgJzAnKTsNCiAgICAgICAgICAgIGluaV9zZXQoJ3hkZWJ1Zy5zaG93X21lbV9kZWx0YScsICcwJyk7DQogICAgICAgICAgICBpbmlfc2V0KCd4ZGVidWcudHJhY2VfZm9ybWF0JywgJzAnKTsgICAvLyBjb21wYWN0IGZvcm1hdA0KICAgICAgICAgICAgaW5pX3NldCgneGRlYnVnLnRyYWNlX291dHB1dF9kaXInLCAkdHJhY2VEaXJlY3RvcnkpOw0KICAgICAgICAgICAgaW5pX3NldCgneGRlYnVnLnRyYWNlX291dHB1dF9uYW1lJywgJHRyYWNlRmlsZSk7DQogICAgICAgIH0NCg0KICAgICAgICAvLyBEZXRlcm1pbmUgdGhlIGdyZXAgc3RyaW5nIGV4Y2x1ZGUgYmFzZWQgb24gdGhlIHRyYWNlIGxldmVsDQogICAgICAgICR0cmFjZUdyZXBTdHJpbmcgPSBzdHJfcmVwZWF0KCcgJywgJGxldmVsICogMikgLiAnICAgICAtPiAnOw0KDQogICAgICAgIC8vIEV4Y2x1ZGUgYXJyYXkNCiAgICAgICAgJGV4Y2x1ZGUgPSBbDQogICAgICAgICAgICAkdHJhY2VHcmVwU3RyaW5nLA0KICAgICAgICAgICAgJ0F1dG9Mb2FkZXI6OicsDQogICAgICAgICAgICAnQXV0b2xvYWRlcjo6JywNCiAgICAgICAgICAgICdBdXRvTG9hZGVyLT4nLA0KICAgICAgICAgICAgJy9ybGcvd2ViL2FwcC9sY2hpc25hbGwvZGVidWctbGNoaXNuYWxsJywNCiAgICAgICAgICAgICcvdmVuZG9yL2NvbXBvc2VyJywNCiAgICAgICAgICAgICcvdmVuZG9yL2xhbWluYXMnLA0KICAgICAgICAgICAgJy92ZW5kb3Ivc3ltZm9ueS92YXItZHVtcGVyJywNCiAgICAgICAgICAgICcvdmVuZG9yL3pmMScsDQogICAgICAgICAgICAnQ29tcG9zZXJcXFxBdXRvbG9hZCcsDQogICAgICAgICAgICAnTGFtaW5hc1xcXExvYWRlcicsDQogICAgICAgICAgICAnU3ltZm9ueVxcXENvbXBvbmVudFxcXFZhckR1bXBlcicsDQogICAgICAgICAgICAnYWJzKCknLA0KICAgICAgICAgICAgJ2FycmF5X2ZpbGwoKScsDQogICAgICAgICAgICAnYXJyYXlfa2V5X2V4aXN0cygpJywNCiAgICAgICAgICAgICdhcnJheV9rZXlzKCknLA0KICAgICAgICAgICAgJ2FycmF5X21lcmdlKCknLA0KICAgICAgICAgICAgJ2FycmF5X3BvcCgpJywNCiAgICAgICAgICAgICdhcnJheV9zZWFyY2goKScsDQogICAgICAgICAgICAnYXNzZXJ0X29wdGlvbnMoKScsDQogICAgICAgICAgICAnYXV0b19pbmNsdWRlX29uY2UoKScsDQogICAgICAgICAgICAnYmFzZW5hbWUoKScsDQogICAgICAgICAgICAnY2VpbCgpJywNCiAgICAgICAgICAgICdjaHIoKScsDQogICAgICAgICAgICAnY2xhc3NfZXhpc3RzKCknLA0KICAgICAgICAgICAgJ2NsYXNzX2ltcGxlbWVudHMoKScsDQogICAgICAgICAgICAnY2xhc3NfcGFyZW50cygpJywNCiAgICAgICAgICAgICdjb25zdGFudCgpJywNCiAgICAgICAgICAgICdkYXRlKCknLA0KICAgICAgICAgICAgJ2RhdGVfZGVmYXVsdF90aW1lem9uZV9nZXQoKScsDQogICAgICAgICAgICAnZGF0ZV9kZWZhdWx0X3RpbWV6b25lX3NldCgpJywNCiAgICAgICAgICAgICdkZWJ1Z19iYWNrdHJhY2UoKScsDQogICAgICAgICAgICAnZGVmaW5lKCknLA0KICAgICAgICAgICAgJ2RlZmluZWQoKScsDQogICAgICAgICAgICAnZGlybmFtZSgpJywNCiAgICAgICAgICAgICdlcnJvcl9nZXRfbGFzdCgpJywNCiAgICAgICAgICAgICdlcnJvcl9yZXBvcnRpbmcoKScsDQogICAgICAgICAgICAnZXhwbG9kZSgpJywNCiAgICAgICAgICAgICdmY2xvc2UoKScsDQogICAgICAgICAgICAnZmlsZV9leGlzdHMoKScsDQogICAgICAgICAgICAnZmlsZXNpemUoKScsDQogICAgICAgICAgICAnZm9wZW4oKScsDQogICAgICAgICAgICAnZnJlYWQoKScsDQogICAgICAgICAgICAnZndyaXRlKCknLA0KICAgICAgICAgICAgJ2Z3cml0ZSgpJywNCiAgICAgICAgICAgICdnY19kaXNhYmxlKCknLA0KICAgICAgICAgICAgJ2djX2VuYWJsZWQoKScsDQogICAgICAgICAgICAnZ2V0X2NmZ192YXIoKScsDQogICAgICAgICAgICAnZ2V0X2luY2x1ZGVfcGF0aCgpJywNCiAgICAgICAgICAgICdnZXRteXBpZCgpJywNCiAgICAgICAgICAgICdnbWRhdGUoKScsDQogICAgICAgICAgICAnZ3pjb21wcmVzcygpJywNCiAgICAgICAgICAgICdnenVuY29tcHJlc3MoKScsDQogICAgICAgICAgICAnaGVhZGVyKCknLA0KICAgICAgICAgICAgJ2hleGRlYygpJywNCiAgICAgICAgICAgICdodG1sZW50aXRpZXMoKScsDQogICAgICAgICAgICAnaHRtbHNwZWNpYWxjaGFycygpJywNCiAgICAgICAgICAgICdpbXBsb2RlKCknLA0KICAgICAgICAgICAgJ2luX2FycmF5KCknLA0KICAgICAgICAgICAgJ2luaV9nZXQoKScsDQogICAgICAgICAgICAnaW5pX3NldCgpJywNCiAgICAgICAgICAgICdpc19hcnJheSgpJywNCiAgICAgICAgICAgICdpc19jYWxsYWJsZSgpJywNCiAgICAgICAgICAgICdpc19kaXIoKScsDQogICAgICAgICAgICAnaXNfZmlsZSgpJywNCiAgICAgICAgICAgICdpc19udWxsKCknLA0KICAgICAgICAgICAgJ2lzX251bWVyaWMoKScsDQogICAgICAgICAgICAnaXNfcmVhZGFibGUoKScsDQogICAgICAgICAgICAnaXNfc3RyaW5nKCknLA0KICAgICAgICAgICAgJ2lzX3N1YmNsYXNzX29mKCknLA0KICAgICAgICAgICAgJ2pzb25fZW5jb2RlKCknLA0KICAgICAgICAgICAgJ2xvY2FsZWNvbnYoKScsDQogICAgICAgICAgICAnbHRyaW0oKScsDQogICAgICAgICAgICAnbWJfY29udmVydF9lbmNvZGluZygpJywNCiAgICAgICAgICAgICdtYl9pbnRlcm5hbF9lbmNvZGluZygpJywNCiAgICAgICAgICAgICdtZDUoKScsDQogICAgICAgICAgICAnbWVtb3J5X2dldF9wZWFrX3VzYWdlKCknLA0KICAgICAgICAgICAgJ21ldGhvZF9leGlzdHMoKScsDQogICAgICAgICAgICAnbnVtYmVyX2Zvcm1hdCgpJywNCiAgICAgICAgICAgICdvYl9nZXRfY2xlYW4oKScsDQogICAgICAgICAgICAnb2Jfc3RhcnQoKScsDQogICAgICAgICAgICAncGFyc2VfaW5pX2ZpbGUoKScsDQogICAgICAgICAgICAncHJlZ19tYXRjaCgpJywNCiAgICAgICAgICAgICdwcmVnX21hdGNoX2FsbCgpJywNCiAgICAgICAgICAgICdwcmVnX3F1b3RlKCknLA0KICAgICAgICAgICAgJ3ByZWdfcmVwbGFjZSgpJywNCiAgICAgICAgICAgICdwcmVnX3JlcGxhY2VfY2FsbGJhY2soKScsDQogICAgICAgICAgICAncHJpbnRfcigpJywNCiAgICAgICAgICAgICdwcm9wZXJ0eV9leGlzdHMoKScsDQogICAgICAgICAgICAncmFuZCgpJywNCiAgICAgICAgICAgICdyZWFscGF0aCgpJywNCiAgICAgICAgICAgICdyZW1vdmVOYXN0eUNoYXJzKCknLA0KICAgICAgICAgICAgLy8ncmVxdWlyZSgnLA0KICAgICAgICAgICAgLy8ncmVxdWlyZV9vbmNlKCcsDQogICAgICAgICAgICAncmVzZXQoKScsDQogICAgICAgICAgICAncm91bmQoKScsDQogICAgICAgICAgICAncnRyaW0oKScsDQogICAgICAgICAgICAnc2VyaWFsaXplKCknLA0KICAgICAgICAgICAgJ3Nlc3Npb25faWQoKScsDQogICAgICAgICAgICAnc2V0X2Vycm9yX2hhbmRsZXIoKScsDQogICAgICAgICAgICAnc2V0X3RpbWVfbGltaXQoKScsDQogICAgICAgICAgICAnc3BsX2F1dG9sb2FkX2NhbGwoKScsDQogICAgICAgICAgICAnc3BsX29iamVjdF9oYXNoKCknLA0KICAgICAgICAgICAgJ3NwcmludGYoKScsDQogICAgICAgICAgICAnc3F1aXooKScsDQogICAgICAgICAgICAnc3RyX3JlcGVhdCgpJywNCiAgICAgICAgICAgICdzdHJfcmVwbGFjZSgpJywNCiAgICAgICAgICAgICdzdHJpcG9zKCknLA0KICAgICAgICAgICAgJ3N0cmxlbigpJywNCiAgICAgICAgICAgICdzdHJwb3MoKScsDQogICAgICAgICAgICAnc3RycnBvcygpJywNCiAgICAgICAgICAgICdzdHJ0b2xvd2VyKCknLA0KICAgICAgICAgICAgJ3N0cnRvdXBwZXIoKScsDQogICAgICAgICAgICAnc3RydHIoKScsDQogICAgICAgICAgICAnc3Vic3RyKCknLA0KICAgICAgICAgICAgJ3RpbWUoKScsDQogICAgICAgICAgICAndHJpbSgpJywNCiAgICAgICAgICAgICd1bmlxaWQoKScsDQogICAgICAgICAgICAndW5zZXJpYWxpemUoKScsDQogICAgICAgIF07DQoNCiAgICAgICAgLy8gRXhjbHVkZSBzdHJpbmcgZm9yIGdyZXANCiAgICAgICAgJGV4Y2x1ZGVTdHJpbmcgPSBpbXBsb2RlKCdcfCcsICRleGNsdWRlKTsNCg0KICAgICAgICAvLyBSdW4gdHJhY2UNCiAgICAgICAgeGRlYnVnX3N0YXJ0X3RyYWNlKCk7DQoNCiAgICAgICAgLy8gUnVuIG9uIHNodXRkb3duDQogICAgICAgIHJlZ2lzdGVyX3NodXRkb3duX2Z1bmN0aW9uKGZ1bmN0aW9uICgpIHVzZSAoJGV4Y2x1ZGVTdHJpbmcsICR0cmFjZVBhdGgpIHsNCiAgICAgICAgICAgIC8vIFN0b3AgdHJhY2UNCiAgICAgICAgICAgIHhkZWJ1Z19zdG9wX3RyYWNlKCk7DQoNCiAgICAgICAgICAgIC8vIFJlZHVjZSBzaXplIG9mIHRyYWNlIGZpbGUgYnkgcmVtb3ZpbmcgdmFyaW91cyBsaW5lcw0KICAgICAgICAgICAgc2hlbGxfZXhlYygiL3Vzci9iaW4vZ3JlcCAtdiAnJGV4Y2x1ZGVTdHJpbmcnICR0cmFjZVBhdGggfCAvdXNyL2Jpbi9zZWQgJ3N8L3JsZy93ZWIvYXBwL2xjaGlzbmFsbC9pbnRlZ3JvLWxjaGlzbmFsbHx8ZycgPiAkdHJhY2VQYXRoLnRtcCAmJiAvdXNyL2Jpbi9tdiAkdHJhY2VQYXRoLnRtcCAkdHJhY2VQYXRoIik7DQoNCiAgICAgICAgICAgIC8vIENyZWF0ZSBhIHNxdWl6IGVudHJ5IHdpdGggdGhlIHRyYWNlIGZpbGUgcGF0aA0KICAgICAgICAgICAgc3F1aXooInhkZWJ1ZzokdHJhY2VQYXRoIik7DQogICAgICAgIH0pOw0KICAgIH0NCn0NCg==
+<?php
+
+use Symfony\Component\VarDumper\Cloner\VarCloner;
+use Symfony\Component\VarDumper\Dumper\HtmlDumper;
+
+if (! function_exists('squiz')) {
+    /**
+     * @param mixed ...$entries
+     * @return bool
+     */
+    function squiz(...$entries): bool
+    {
+        // Init
+        $comment = null;
+        $xdebug = null;
+        $terminated = false;
+        $htmlDump = null;
+
+        // Process entries
+        foreach ($entries as $index => $entry) {
+            // Look for comment
+            if (is_string($entry) && strncasecmp($entry, 'comment:', 8) === 0) {
+                $comment = preg_replace('/^comment:/i', '', $entry);
+                unset($entries[$index]);
+                continue;
+            }
+
+            // Look for Xdebug trace file
+            if (is_string($entry) && strncasecmp($entry, 'xdebug:', 7) === 0) {
+                $xdebug = preg_replace('/^xdebug:/i', '', $entry);
+                unset($entries[$index]);
+                continue;
+            }
+
+            // Look for called from squizd()
+            if ($entry === '__TERMINATED__') {
+                $terminated = true;
+                unset($entries[$index]);
+            }
+        }
+
+        // Get backtrace
+        $backtrace = debug_backtrace(DEBUG_BACKTRACE_IGNORE_ARGS, 2);
+
+        // Check if this was called from squizd() function
+        if ($terminated) {
+            // Determine file and line calling this
+            $file = $backtrace[1]['file'] ?? 'unknown';
+            $line = $backtrace[1]['line'] ?? 'unknown';
+        } else {
+            // Determine file and line calling this
+            $file = $backtrace[0]['file'] ?? 'unknown';
+            $line = $backtrace[0]['line'] ?? 'unknown';
+        }
+
+        // Get class and function calling this
+        $class = $backtraceEntry = $backtrace[1]['class'] ?? null;
+        $function = $backtraceEntry = $backtrace[1]['function'] ?? null;
+
+        // Get trace string by throwing an exception
+        $traceString = (new \Exception())->getTraceAsString();
+
+        // Determine user and project
+        $fileArray = explode('/', trim($file, '/'));
+        $user = $fileArray[3];
+        $project = $fileArray[4];
+
+        // For home Docker container
+        if (gethostname() === 'debug') {
+            $user = 'app';
+        }
+
+        // Determine log directory
+        $logDirectory = "/rlg/web/log/$user/debug/entries";
+
+        // Create log directory
+        if ( ! is_dir($logDirectory)) {
+            mkdir($logDirectory);
+            chmod($logDirectory, 0770);
+        }
+
+        // Determine log file
+        $id = (int) (microtime(true) * 1_000_000);
+        $logFile = "$logDirectory/$id.log";
+
+        // Process entries
+        foreach ($entries as $index => $entry) {
+            // Add spacer for 2nd and subsequent entries
+            if ($index > 0) {
+                $htmlDump .= '<div class="spacer"></div>';
+            }
+
+            // Convert entry to Symfony VarDumper HTML
+            $cloner = new VarCloner;
+            $dumper = new HtmlDumper;
+            $cloned = $cloner->cloneVar($entry);
+            ob_start();
+            $dumper->dump($cloned);
+            $htmlDump .= ob_get_clean();
+        }
+
+        // Get request data
+        $requestPath = $_SERVER['REQUEST_URI'] ?? '';
+        $requestMethod = $_SERVER['REQUEST_METHOD'] ?? '';
+        $requestContentType = $_SERVER['CONTENT_TYPE'] ?? '';
+        $requestGet = $_GET ?? [];
+        $requestPost = $_POST ?? [];
+
+        // Detect Ajax POST request
+        if ($requestMethod === 'POST' && stripos($requestContentType, 'application/json') === 0) {
+            $requestPost = json_decode(file_get_contents('php://input'), true);
+        }
+
+        // Detect running in PHPUnit
+        $phpUnit = defined('APP_TESTING');
+
+        // Set output
+        $output = [
+                'id' => $id,
+                'path' => $logFile,
+                'datetime' => date('Y-m-d H:i:s'),
+                'file' => $file,
+                'line' => $line,
+                'class' => $class,
+                'function' => $function,
+                'comment' => $comment,
+                'xdebug' => $xdebug,
+                'terminated' => $terminated,
+                'trace' => $traceString,
+                'dump' => base64_encode($htmlDump),
+                'request' => [
+                        'path' => $requestPath,
+                        'method' => $requestMethod,
+                        'get' => $requestGet,
+                        'post' => $requestPost,
+                ],
+                'phpUnit' => $phpUnit,
+        ];
+
+        // Output file
+        file_put_contents($logFile, serialize($output));
+
+        return true;
+    }
+}
+
+if (! function_exists('squizd')) {
+    /**
+     * @param mixed ...$entries
+     * @return bool
+     */
+    function squizd(...$entries): bool
+    {
+        // Add entry
+        squiz('__TERMINATED__', ...$entries);
+
+        // Terminate
+        exit;
+    }
+}
+
+if (! function_exists('trace')) {
+    /**
+     * @return void
+     */
+    function trace(int $level = 20): void
+    {
+        // Check if trace is enabled in the cookie
+        $traceEnabled = isset($_COOKIE['XDEBUG_TRACE']) && $_COOKIE['XDEBUG_TRACE'] === '1';
+
+        if (! $traceEnabled) {
+            return;
+        }
+
+        // Check level
+        if ($level < 1) {
+            $level = 1;
+        }
+
+        // Get file calling this
+        $backtrace = debug_backtrace(DEBUG_BACKTRACE_IGNORE_ARGS, 2);
+        $file = $backtrace[0]['file'] ?? 'unknown';
+
+        // Determine user
+        $fileArray = explode('/', trim($file, '/'));
+        $user = $fileArray[3];
+
+        // For home Docker container
+        if (gethostname() === 'debug') {
+            $user = 'app';
+        }
+
+        // Determine trace directory
+        $traceDirectory = "/rlg/web/log/$user/debug/xdebug";
+
+        // Create trace directory
+        if ( ! is_dir($traceDirectory)) {
+            mkdir($traceDirectory);
+            chmod($traceDirectory, 0770);
+        }
+
+        // Determine trace file name and path
+        $id = (int) (microtime(true) * 1_000_000);
+        $traceFile = "trace.$id";
+        $tracePath = "$traceDirectory/$traceFile.xt";
+
+        // Determine Xdebug version
+        // The ini setting are different between version 2 and 3
+        $xdebugVersion = phpversion('xdebug');
+
+        // Set xdebug ini settings
+        if (version_compare($xdebugVersion, '3.0.0', '>=')) {
+            // Version 3
+            ini_set('xdebug.output_dir', $traceDirectory);
+            ini_set('xdebug.trace_output_name', $traceFile);
+        } else {
+            // Version 2
+            ini_set('xdebug.collect_params', '0');
+            ini_set('xdebug.collect_return', '0');
+            ini_set('xdebug.collect_assignments', '0');
+            ini_set('xdebug.show_mem_delta', '0');
+            ini_set('xdebug.trace_format', '0');   // compact format
+            ini_set('xdebug.trace_output_dir', $traceDirectory);
+            ini_set('xdebug.trace_output_name', $traceFile);
+        }
+
+        // Determine the grep string exclude based on the trace level
+        $traceGrepString = str_repeat(' ', $level * 2) . '     -> ';
+
+        // Exclude array
+        $exclude = [
+                $traceGrepString,
+                'AutoLoader::',
+                'Autoloader::',
+                'AutoLoader->',
+                '/rlg/web/app/lchisnall/debug-lchisnall',
+                '/vendor/composer',
+                '/vendor/laminas',
+                '/vendor/symfony/var-dumper',
+                '/vendor/zf1',
+                'Composer\\\Autoload',
+                'Laminas\\\Loader',
+                'Symfony\\\Component\\\VarDumper',
+                'abs()',
+                'array_fill()',
+                'array_key_exists()',
+                'array_keys()',
+                'array_merge()',
+                'array_pop()',
+                'array_search()',
+                'assert_options()',
+                'auto_include_once()',
+                'basename()',
+                'ceil()',
+                'chr()',
+                'class_exists()',
+                'class_implements()',
+                'class_parents()',
+                'constant()',
+                'date()',
+                'date_default_timezone_get()',
+                'date_default_timezone_set()',
+                'debug_backtrace()',
+                'define()',
+                'defined()',
+                'dirname()',
+                'error_get_last()',
+                'error_reporting()',
+                'explode()',
+                'fclose()',
+                'file_exists()',
+                'filesize()',
+                'fopen()',
+                'fread()',
+                'fwrite()',
+                'fwrite()',
+                'gc_disable()',
+                'gc_enabled()',
+                'get_cfg_var()',
+                'get_include_path()',
+                'getmypid()',
+                'gmdate()',
+                'gzcompress()',
+                'gzuncompress()',
+                'header()',
+                'hexdec()',
+                'htmlentities()',
+                'htmlspecialchars()',
+                'implode()',
+                'in_array()',
+                'ini_get()',
+                'ini_set()',
+                'is_array()',
+                'is_callable()',
+                'is_dir()',
+                'is_file()',
+                'is_null()',
+                'is_numeric()',
+                'is_readable()',
+                'is_string()',
+                'is_subclass_of()',
+                'json_encode()',
+                'localeconv()',
+                'ltrim()',
+                'mb_convert_encoding()',
+                'mb_internal_encoding()',
+                'md5()',
+                'memory_get_peak_usage()',
+                'method_exists()',
+                'number_format()',
+                'ob_get_clean()',
+                'ob_start()',
+                'parse_ini_file()',
+                'preg_match()',
+                'preg_match_all()',
+                'preg_quote()',
+                'preg_replace()',
+                'preg_replace_callback()',
+                'print_r()',
+                'property_exists()',
+                'rand()',
+                'realpath()',
+                'removeNastyChars()',
+            //'require(',
+            //'require_once(',
+                'reset()',
+                'round()',
+                'rtrim()',
+                'serialize()',
+                'session_id()',
+                'set_error_handler()',
+                'set_time_limit()',
+                'spl_autoload_call()',
+                'spl_object_hash()',
+                'sprintf()',
+                'squiz()',
+                'str_repeat()',
+                'str_replace()',
+                'stripos()',
+                'strlen()',
+                'strpos()',
+                'strrpos()',
+                'strtolower()',
+                'strtoupper()',
+                'strtr()',
+                'substr()',
+                'time()',
+                'trim()',
+                'uniqid()',
+                'unserialize()',
+        ];
+
+        // Exclude string for grep
+        $excludeString = implode('\|', $exclude);
+
+        // Run trace
+        xdebug_start_trace();
+
+        // Run on shutdown
+        register_shutdown_function(function () use ($excludeString, $tracePath) {
+            // Stop trace
+            xdebug_stop_trace();
+
+            // Reduce size of trace file by removing various lines
+            shell_exec("/usr/bin/grep -v '$excludeString' $tracePath | /usr/bin/sed 's|/rlg/web/app/lchisnall/integro-lchisnall||g' > $tracePath.tmp && /usr/bin/mv $tracePath.tmp $tracePath");
+
+            // Create a squiz entry with the trace file path
+            squiz("xdebug:$tracePath");
+        });
+    }
+}
