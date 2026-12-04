@@ -41,12 +41,18 @@ document.addEventListener('DOMContentLoaded', () => {
                     html += '</div></div>';
                 }
 
-                html += `<div class="line"><pre>${entry.request.method} ${requestPath}</pre></div>`;
+                if (entry.phpUnit === true) {
+                    html += `<div class="line"><pre>PHPUnit</pre></div>`;
+                } else {
+                    html += `<div class="line"><pre>${entry.request.method} ${requestPath}</pre></div>`;
+                }
 
                 if (entry.request.method === 'GET') {
                     html += `<div id="request-${entry.id}" class="request"><pre>` + JSON.stringify(entry.request.get, null, 4) + '</pre></div>';
                 } else if (entry.request.method === 'POST') {
                     html += `<div id="request-${entry.id}" class="request"><pre>` + JSON.stringify(entry.request.post, null, 4) + '</pre></div>';
+                } else {
+                    html += `<div id="request-${entry.id}" class="request"><pre>` + JSON.stringify([], null, 4) + '</pre></div>';
                 }
 
                 if (entry.xdebug) {
