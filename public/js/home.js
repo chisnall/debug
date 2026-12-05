@@ -1,13 +1,15 @@
 document.addEventListener('DOMContentLoaded', () => {
     // Add new entries to the DOM
     function addEntries(data) {
-        const noEntries = entriesContainer.textContent.includes('No entries');
+        const noEntries = noEntriesContainer.textContent.includes('No entries');
+
+        console.log(noEntries);
 
         let html = '';
 
         // Check for no entries
         if (noEntries) {
-            entriesContainer.innerHTML = '';
+            noEntriesContainer.innerHTML = '';
         }
 
         if (data.length) {
@@ -77,9 +79,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
         showNotice();
 
-        entriesContainer.insertAdjacentHTML('beforeend', html);
+        newEntriesContainer.insertAdjacentHTML('beforeend', html);
 
-        runScriptsFrom(entriesContainer);
+        runScriptsFrom(newEntriesContainer);
     }
 
     // Remove entries from the DOM
@@ -139,10 +141,21 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }
 
+    // Clear all entries
+    function clearEntries() {
+        noEntriesContainer.innerHTML = '<pre>No entries.</pre>';
+        existingEntriesContainer.innerText = '';
+        newEntriesContainer.innerText = '';
+    }
+
     const debugToken = document.getElementById('debugToken').value;
     const debugPollingInterval = (+document.getElementById('debugPollingInterval').value) || 1000;
 
     const entriesContainer = document.getElementById("entries-container");
+    const existingEntriesContainer = document.getElementById("existing-entries-container");
+    const newEntriesContainer = document.getElementById("new-entries-container");
+    const noEntriesContainer = document.getElementById("no-entries");
+
     const notify1 = document.getElementById("notify-1");
     const notify2 = document.getElementById("notify-2");
 
@@ -174,7 +187,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 },
             });
 
-            entriesContainer.innerHTML = '<pre>No entries.</pre>';
+            clearEntries();
         } catch (error) {
             console.error("Request failed:", error);
         }
@@ -209,7 +222,7 @@ document.addEventListener('DOMContentLoaded', () => {
             let entriesCount = document.querySelectorAll('div.entry').length;
 
             if (entriesCount === 0) {
-                entriesContainer.innerHTML = '<pre>No entries.</pre>';
+                clearEntries();
             }
 
             try {

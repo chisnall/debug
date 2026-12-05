@@ -73,127 +73,131 @@ $logEntries = $params['logEntries'];
 </div>
 
 <div id="entries-container">
+    <div id="no-entries">
     <?php if(count($logEntries) === 0): ?>
         <pre>No entries.</pre>
     <?php endif; ?>
+    </div>
 
-    <?php foreach ($logEntries as $logEntry): ?>
-        <!--        --><?php //dump($logEntry) ?>
+    <div id="existing-entries-container">
+        <?php foreach ($logEntries as $logEntry): ?>
+            <div id="entry-<?= $logEntry['id'] ?>" class="entry">
+                <?php if($logEntry['terminated']): ?>
+                    <div class="terminated">
+                        <div class="datetime">
+                            <pre class="datetime"><?= $logEntry['datetime'] ?></pre>
 
-        <div id="entry-<?= $logEntry['id'] ?>" class="entry">
-            <?php if($logEntry['terminated']): ?>
-                <div class="terminated">
-                    <div class="datetime">
-                        <pre class="datetime"><?= $logEntry['datetime'] ?></pre>
+                            <!-- These icons are from Flowbite: https://flowbite.com/icons/ -->
 
-                        <!-- These icons are from Flowbite: https://flowbite.com/icons/ -->
-
-                        <div class="trace-icon" data-id="<?= $logEntry['id'] ?>">
-                            <svg fill="none" viewBox="4 2 16 20">
-                                <path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M9 8h10M9 12h10M9 16h10M4.99 8H5m-.02 4h.01m0 4H5"/>
-                            </svg>
-                        </div>
-
-                        <div class="delete-icon" data-id="<?= $logEntry['id'] ?>">
-                            <svg fill="none" viewBox="4 2 16 20">
-                                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 7h14m-9 3v8m4-8v8M10 3h4a1 1 0 0 1 1 1v3H9V4a1 1 0 0 1 1-1ZM6 7h12v13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V7Z"></path>
-                            </svg>
-                        </div>
-                    </div>
-
-                    <pre>terminated</pre>
-                </div>
-            <?php else: ?>
-                <div class="line">
-                    <div class="datetime">
-                        <pre class="datetime"><?= $logEntry['datetime'] ?></pre>
-
-                        <!-- These icons are from Flowbite: https://flowbite.com/icons/ -->
-
-                        <div class="request-icon" data-id="<?= $logEntry['id'] ?>">
-                            <svg fill="currentColor" viewBox="0 0 24 24">
-                                <path fill-rule="evenodd" d="M4.857 3A1.857 1.857 0 0 0 3 4.857v4.286C3 10.169 3.831 11 4.857 11h4.286A1.857 1.857 0 0 0 11 9.143V4.857A1.857 1.857 0 0 0 9.143 3H4.857Zm10 0A1.857 1.857 0 0 0 13 4.857v4.286c0 1.026.831 1.857 1.857 1.857h4.286A1.857 1.857 0 0 0 21 9.143V4.857A1.857 1.857 0 0 0 19.143 3h-4.286Zm-10 10A1.857 1.857 0 0 0 3 14.857v4.286C3 20.169 3.831 21 4.857 21h4.286A1.857 1.857 0 0 0 11 19.143v-4.286A1.857 1.857 0 0 0 9.143 13H4.857Zm10 0A1.857 1.857 0 0 0 13 14.857v4.286c0 1.026.831 1.857 1.857 1.857h4.286A1.857 1.857 0 0 0 21 19.143v-4.286A1.857 1.857 0 0 0 19.143 13h-4.286Z" clip-rule="evenodd"/>
-                            </svg>
-                        </div>
-
-                        <?php if($logEntry['xdebug']): ?>
-                            <div class="disabled-icon">
-                                <svg fill="none" viewBox="4 2 16 20">
-                                    <path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M9 8h10M9 12h10M9 16h10M4.99 8H5m-.02 4h.01m0 4H5"/>
-                                </svg>
-                            </div>
-                        <?php else: ?>
                             <div class="trace-icon" data-id="<?= $logEntry['id'] ?>">
                                 <svg fill="none" viewBox="4 2 16 20">
                                     <path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M9 8h10M9 12h10M9 16h10M4.99 8H5m-.02 4h.01m0 4H5"/>
                                 </svg>
                             </div>
-                        <?php endif; ?>
 
-                        <div class="delete-icon" data-id="<?= $logEntry['id'] ?>">
-                            <svg fill="none" viewBox="4 2 16 20">
-                                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 7h14m-9 3v8m4-8v8M10 3h4a1 1 0 0 1 1 1v3H9V4a1 1 0 0 1 1-1ZM6 7h12v13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V7Z"></path>
-                            </svg>
+                            <div class="delete-icon" data-id="<?= $logEntry['id'] ?>">
+                                <svg fill="none" viewBox="4 2 16 20">
+                                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 7h14m-9 3v8m4-8v8M10 3h4a1 1 0 0 1 1 1v3H9V4a1 1 0 0 1 1-1ZM6 7h12v13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V7Z"></path>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <pre>terminated</pre>
+                    </div>
+                <?php else: ?>
+                    <div class="line">
+                        <div class="datetime">
+                            <pre class="datetime"><?= $logEntry['datetime'] ?></pre>
+
+                            <!-- These icons are from Flowbite: https://flowbite.com/icons/ -->
+
+                            <div class="request-icon" data-id="<?= $logEntry['id'] ?>">
+                                <svg fill="currentColor" viewBox="0 0 24 24">
+                                    <path fill-rule="evenodd" d="M4.857 3A1.857 1.857 0 0 0 3 4.857v4.286C3 10.169 3.831 11 4.857 11h4.286A1.857 1.857 0 0 0 11 9.143V4.857A1.857 1.857 0 0 0 9.143 3H4.857Zm10 0A1.857 1.857 0 0 0 13 4.857v4.286c0 1.026.831 1.857 1.857 1.857h4.286A1.857 1.857 0 0 0 21 9.143V4.857A1.857 1.857 0 0 0 19.143 3h-4.286Zm-10 10A1.857 1.857 0 0 0 3 14.857v4.286C3 20.169 3.831 21 4.857 21h4.286A1.857 1.857 0 0 0 11 19.143v-4.286A1.857 1.857 0 0 0 9.143 13H4.857Zm10 0A1.857 1.857 0 0 0 13 14.857v4.286c0 1.026.831 1.857 1.857 1.857h4.286A1.857 1.857 0 0 0 21 19.143v-4.286A1.857 1.857 0 0 0 19.143 13h-4.286Z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+
+                            <?php if($logEntry['xdebug']): ?>
+                                <div class="disabled-icon">
+                                    <svg fill="none" viewBox="4 2 16 20">
+                                        <path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M9 8h10M9 12h10M9 16h10M4.99 8H5m-.02 4h.01m0 4H5"/>
+                                    </svg>
+                                </div>
+                            <?php else: ?>
+                                <div class="trace-icon" data-id="<?= $logEntry['id'] ?>">
+                                    <svg fill="none" viewBox="4 2 16 20">
+                                        <path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M9 8h10M9 12h10M9 16h10M4.99 8H5m-.02 4h.01m0 4H5"/>
+                                    </svg>
+                                </div>
+                            <?php endif; ?>
+
+                            <div class="delete-icon" data-id="<?= $logEntry['id'] ?>">
+                                <svg fill="none" viewBox="4 2 16 20">
+                                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 7h14m-9 3v8m4-8v8M10 3h4a1 1 0 0 1 1 1v3H9V4a1 1 0 0 1 1-1ZM6 7h12v13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V7Z"></path>
+                                </svg>
+                            </div>
                         </div>
                     </div>
-                </div>
-            <?php endif; ?>
-
-            <div class="line">
-                <?php if($logEntry['phpUnit']): ?>
-                    <pre>PHPUnit</pre>
-                <?php else: ?>
-                    <pre><?= $logEntry['request']['method'] . ' ' . parse_url($logEntry['request']['path'], PHP_URL_PATH) ?></pre>
                 <?php endif; ?>
-            </div>
-
-            <div id="request-<?= $logEntry['id'] ?>" class="request">
-                <?php if ($logEntry['request']['method'] == 'GET'): ?>
-                    <pre><?php echo json_encode($logEntry['request']['get'], JSON_PRETTY_PRINT) ?></pre>
-                <?php elseif ($logEntry['request']['method'] == 'POST'): ?>
-                    <pre><?php echo json_encode($logEntry['request']['post'], JSON_PRETTY_PRINT) ?></pre>
-                <?php else: ?>
-                    <pre><?php echo json_encode([], JSON_PRETTY_PRINT) ?></pre>
-                <?php endif; ?>
-            </div>
-
-            <?php if($logEntry['xdebug']): ?>
-                <div class="line">
-                    <pre>Xdebug trace</pre>
-                </div>
 
                 <div class="line">
-                    <pre><a class="xdebug" href="/xdebug?id=<?= $logEntry['id'] ?>" target="_blank"><?= basename($logEntry['xdebug']) ?></a></pre>
+                    <?php if($logEntry['phpUnit']): ?>
+                        <pre>PHPUnit</pre>
+                    <?php else: ?>
+                        <pre><?= $logEntry['request']['method'] . ' ' . parse_url($logEntry['request']['path'], PHP_URL_PATH) ?></pre>
+                    <?php endif; ?>
                 </div>
-            <?php else: ?>
-                <?php if ($logEntry['class'] && $logEntry['function']): ?>
+
+                <div id="request-<?= $logEntry['id'] ?>" class="request">
+                    <?php if ($logEntry['request']['method'] == 'GET'): ?>
+                        <pre><?php echo json_encode($logEntry['request']['get'], JSON_PRETTY_PRINT) ?></pre>
+                    <?php elseif ($logEntry['request']['method'] == 'POST'): ?>
+                        <pre><?php echo json_encode($logEntry['request']['post'], JSON_PRETTY_PRINT) ?></pre>
+                    <?php else: ?>
+                        <pre><?php echo json_encode([], JSON_PRETTY_PRINT) ?></pre>
+                    <?php endif; ?>
+                </div>
+
+                <?php if($logEntry['xdebug']): ?>
                     <div class="line">
-                        <pre><?= $logEntry['class'] . ' → ' . $logEntry['function'] . '()' ?></pre>
+                        <pre>Xdebug trace</pre>
+                    </div>
+
+                    <div class="line">
+                        <pre><a class="xdebug" href="/xdebug?id=<?= $logEntry['id'] ?>" target="_blank"><?= basename($logEntry['xdebug']) ?></a></pre>
+                    </div>
+                <?php else: ?>
+                    <?php if ($logEntry['class'] && $logEntry['function']): ?>
+                        <div class="line">
+                            <pre><?= $logEntry['class'] . ' → ' . $logEntry['function'] . '()' ?></pre>
+                        </div>
+                    <?php endif; ?>
+
+                    <div class="line">
+                        <pre><?= $logEntry['file'] . ':' . $logEntry['line'] ?></pre>
+                    </div>
+
+                    <?php if($logEntry['comment']): ?>
+                        <div class="line">
+                            <pre class="italic"><?= $logEntry['comment'] ?></pre>
+                        </div>
+                    <?php endif; ?>
+
+                    <div id="trace-<?= $logEntry['id'] ?>" class="trace">
+                        <pre><?= $logEntry['trace'] ?></pre>
+                    </div>
+
+                    <div class="vardump">
+                        <?php echo base64_decode($logEntry['dump']); ?>
                     </div>
                 <?php endif; ?>
 
-                <div class="line">
-                    <pre><?= $logEntry['file'] . ':' . $logEntry['line'] ?></pre>
-                </div>
+                <hr>
+            </div>
+        <?php endforeach; ?>
+    </div>
 
-                <?php if($logEntry['comment']): ?>
-                    <div class="line">
-                        <pre class="italic"><?= $logEntry['comment'] ?></pre>
-                    </div>
-                <?php endif; ?>
-
-                <div id="trace-<?= $logEntry['id'] ?>" class="trace">
-                    <pre><?= $logEntry['trace'] ?></pre>
-                </div>
-
-                <div class="vardump">
-                    <?php echo base64_decode($logEntry['dump']); ?>
-                </div>
-            <?php endif; ?>
-
-            <hr>
-        </div>
-    <?php endforeach; ?>
+    <div id="new-entries-container"></div>
 </div>
 
 <form>
