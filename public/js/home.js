@@ -3,8 +3,6 @@ document.addEventListener('DOMContentLoaded', () => {
     function addEntries(data) {
         const noEntries = noEntriesContainer.textContent.includes('No entries');
 
-        console.log(noEntries);
-
         let html = '';
 
         // Check for no entries
